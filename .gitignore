@@ -1,0 +1,4 @@
+config/database.php
+*.tmp
+.DS_Store
+Thumbs.db
